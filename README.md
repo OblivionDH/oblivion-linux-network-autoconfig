@@ -160,11 +160,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact
 
-For questions, bug reports, or general inquiries, reach out to Oblivion via our website: [https://odh.ivan-vcard.xyz](https://odh.ivan-vcard.xyz)
+For questions, bug reports, or general inquiries, reach out to Oblivion via our website: [https://obliviondh.com](https://obliviondh.com)
 
 ---
 
-Developed with ❤️ by [@ivanbg_2004](https://github.com/ivanbg2004) and remastered by [Oblivion](https://odh.ivan-vcard.xyz) 6 years later.
+Developed with ❤️ by [@ivanbg_2004](https://github.com/ivanbg2004) and remastered by [Oblivion](https://obliviondh.com) 6 years later.
 Oblivion is a Linux-first company, but we reluctantly support other platforms.
 
 
