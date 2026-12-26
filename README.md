@@ -68,7 +68,7 @@
 1.  **Clone the Repository:**
 
     ```bash
-    git clone https://github.com/ivanbg2004/oblivion-linux-network-autoconfig
+    git clone https://github.com/OblivionDH/oblivion-linux-network-autoconfig
     cd oblivion-linux-network-autoconfig
     ```
 
